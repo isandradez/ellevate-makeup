@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ellevate Makeup</title>
+  <meta name="description" content="Site de produtos de maquiagem com foco em usabilidade e acessibilidade.">
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --brand: #0a66c2;
+      --text: #222;
+      --muted: #666;
+      --card: #f4f8ff;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--brand);
+      color: #fff;
+      padding: 1rem;
+    }
+
+    header .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-weight: 500;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    h1, h2, h3 {
+      color: var(--brand);
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 2rem;
+      background: linear-gradient(180deg, #e7f0ff, #ffffff);
+      padding: 3rem 1rem;
+      border-radius: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      height: 200px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: var(--brand);
+    }
+
+    button {
+      background: var(--brand);
+      color: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: auto;
+    }
+
+    button:hover {
+      background: #094c91;
+    }
+
+    footer {
+      background: #f5f5f5;
+      padding: 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 2rem;
+    }
+
+    /* Acessibilidade */
+    a:focus, button:focus {
+      outline: 3px solid #ffcc00;
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 0;
+      top: -40px;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+      z-index: 100;
+      transition: top 0.3s;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    @media (max-width: 600px) {
+      header .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
+  <header>
+    <div class="container">
+      <h1>Ellevate Makeup</h1>
+      <nav aria-label="Menu principal">
+        <a href="#home">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="home" class="hero">
+      <h1>Bem-vinda à Ellevate</h1>
+      <p>Elevando o cuidado, valorizando você. Explore nossa coleção de maquiagem desenvolvida para realçar sua beleza natural.</p>
+    </section>
+
+    <section id="produtos">
+      <h2>Produtos em Destaque</h2>
+      <div class="products">
+        <div class="card">
+          <img src=data:image/webp;base64,UklGRnIIAABXRUJQVlA4IGYIAADwJACdASqOAI4APkEcjEOioaGW6oTIKAQEsoBqnxowT1B/M389tc/T6SNu35gPNa9Iu87f0D1AOl+yFdSLwx8zHx6U9TL/ufyX5Z5cdlHvuNUHvfsDX2D1BvzT/yvVO0TvXHsHfrh1qjrlGIj4ZQkpX+S6hE43tnixjBJXE0IAoTOU6E2ctQFwz1dntyGUp9IMnu96TZqlXvpz732H40U7rjXUYY8xZGpGmyAPNhCEKppSH9PkGYFKrZdilmF09Jj9nqX80AwJLj2RS0+1pZHcHLHdKsjTzByxceLnLHIBk7m2YTZW9yDEAn1eCk3qZp/L4H2S/nI6i7w1wThtUaJh1djsGGj1XAWt9adGaff8yltNEcC+bU5Jssb40Y/T5iGX0Hyj5BjD/4yG+C3INEiAAP7+JGCs+mS63xxMV7hewaR7f98C+x7e7BpyOyNXEbNU1HZOYfO3S0GP1/yb476cVs7JMobSb0bYHyLOLoIUeoOHn11QNkQvssrlOuzmJSooQQtznG4YtBf4sd52t/F3Ww672uNgkt4+VCE3/qrEv/Uvn/xi+17+yOuwP8F1kfM/BFu3oZP/bUuJD3WbotY2e68u9Cm1HQK3r+pD/ix6x/hLY/NgiSy3Q0gNsM70wgJB/hadaMFPXN9/r97MUk8avU8G4v3lCsbPb/4XaF9xLljc1Z8V6UTr61MNqot9EyehQwYYez6fsN1JwNdWl90flJ2eBGE3B/xS+SURF0h0a9ioj25pxOxS3WREMlZwzOPOk/ubLy/Y+y/ATh3lu06WC0dqT2bdQBysIywtGeDdkkQ5JMU2ttOLX9iZB6wMJMDlmxOaS3XXQQXNU4Jly5/Y/6fb8At9BDYVfk49smllJ/fXGnLDAJfPJ/6TciW3QOlhMgjIu3ffd6d+OS5K+3cKrD1839hO75y+RZ+94Z7owuXPXdDEhAYFht6JtZz/UCcPSgG8T/EHlHjhI5ZZ3YEI9RbBQI3J2joFtTtX1fdUKeRdVDWQiccGL3k2v+DX6Iy/SUZetXXxWmBvq4Jc9sXIdJfmFAp6Gij3M4uKLs0iHPCB7oUgR9/PfjATP6nJAMcx614wkClvzX6KA8c3shDKjwhSOU3Xj7+LprsdBBYvn3w0/OPkYqEDYus3MB50/58JiaYVr2WjFtYmvIwAOQK5Vl1pQEpfCue6cee26ZeCM/wut49RTC5gNtMkahPj+Xgu7TRsQZEM2eoGblJsjQP1RG0HGs6pR6gnfzfA5wPx/thULwHWeZFLMQxHLJlyFEcJgLqfXxPGD9ZQssWbfhNEDw/v81Wr2PMyvHgDMzLqJkICdbc/DLfu2nvUlclQ4M6hcxd+ubH9b++pLyBSQsC/wLxf/DjnbomkLj9UCpMDIuGwDMM7YX22X4O68Ex4JW53HS5nTd40GmMIEHDbtqWuPLHIfP8gdwRBw3t1D9EMyS8k0Fn9S9Q0b3RjX7biN5Ot2jU8JanJXVHDy2ckF1B0yv+QW9Vhr9Hyf+9+jLH/4M79u5hKv6ZXz//k8HwquC4hJQiVwUiVa/vvSvKs6Y9ICPq7sPFzjCgkNI8KeVLPgPpSh2Yv45FOKcf4wC7lhC8zP9WKkJze2WVfx+b/yTkwIrRJaxxu7FYuByiLJF0W9L6/mUfPb9QLLmcIJ3wnllDPiUVbG7UF7/pfAbybhZYNHt7swtNYDPP9nIY8UwJ4g2ySYSEQGy/pvG9L9oA7gClJF107ZcnBjsC7IGyOQ+aQRBC7gELY/twPIpE50qBQR2REgEh78bCVB0bT4TMHYWzilv4bLPj/ElpRz4oiQ+Da/QauPhQlFkUOxJy+jRXdTv94dCNiK0wFfPH+miWYtQQVst+xaY2Ida2jo0kW3vkfVQmngVLVEVXlsje55emeAv2iu5pdDS/MW2eM6okcaolDPtObo/JOwbOB2Nh8KZL+dxFOk46Qr5C3Qj7SEjDyBc5hqNn1iJwCpXckIUp/E5xpPtpOCqS3gNz3dhiO243QDZ/evYUU+E2YzbV8v1xyQz7gJaO36GkaAefdeKRv8QjXTn3MPqRoDf+d21cqTF0WE5fL+1SQKKqGMv61l+0aFjT6pvqWXJiikHKUMQ9PEUW587/Q7FCqIuuEI78ywEvhaHfQW4ezqftBRucARjMthKtKT8lpWTLk4/QejfNFLciEgiEEeYBgXQIfAFgxPkuG01gjauNEk5KprWyIC5/DcCV7AjhN0UkyCxd0sXlwJLWyWtDYLOTvLpnXY5Gkv0tqFRsL5eXU7vtvnZB9gGB29teh5MGClAYmzhGXGydiiNZOfkotbr1OXi95Kcavk/0rIoj5f6+945t0fg0coiVBVGykjmqWfoTCM8n8fG/9o74kQiUH1g2SmOsAjZZ8YltQG8ZhCGyMLIZusqkMyCqnIt1vb7USbHiTHouhdUzE+0D0VMo/nibSt5gQ4HBhpW4W41qYiz/gWXqe5f+STaCG+/ec96oUh2NrIVXCkpsmzg84R6Wl1IpL2iKy/YgFX5PGfSVpCF0MnfvkX9wvChrsuZzNTNx327UGKBscHITO7iYnfM3NL8I9MmXOAHNJSqFqROwaxYums/Gjj+JKdb8xCZ/caZrgj+J0kVja7qb835mO1hq7v9tPkmp9J/nmpR1CUYzEVNX0YUVyyPmkB1iGO3pEjVRgJjge6nFfpwJvu7Hou8/ezVZ4YGrVNEnxcWtzK14kTKGFHrHdf94vny+0gv8DhOu6OiSdfx2dvf+kIxOH696ifkGwMz398DC9DsNrVMy6O++BDCBsRlMzuW9932QMBtrCLRD/hDAaKJ4zaei7P17FeU7d/BoyBw8mnFxEvpf3wN62/iw7e69RDWJ6+VhKdwAAAA== alt="Batom hidratante rosé sobre fundo claro">
+          <h3>Batom Hidratante Rosé</h3>
+          <p>Textura cremosa, hidratação intensa e longa duração.</p>
+          <p class="price">R$ 79,90</p>
+          <button>Adicionar ao carrinho</button>
+        </div>
+
+        <div class="card">
+          <img src=https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR-kfESkWBteWqhB9kxfV3IteLOETkAXNBM9_mDh9QyiHSjVVvNWy3IKBqpOYHShZ28V_2gyKa2eajZLNHmTbSlXt4Cfv5u-lLg28Mrfc_YKE_81Ar3S9FkBRH6Irmq80UZyZBnHupY_w&usqp=CAc alt="Base líquida em frascos transparentes">
+          <h3>Base Líquida Natural</h3>
+          <p>Alta cobertura com acabamento leve e natural.</p>
+          <p class="price">R$ 59,90</p>
+          <button>Adicionar ao carrinho</button>
+        </div>
+
+        <div class="card">
+          <img src=data:image/jpeg;base64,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 alt="Paleta de sombras neutras aberta com pincel">
+          <h3>Paleta de Sombras Neutras</h3>
+          <p>Oito tons clássicos com alta pigmentação e fixação.</p>
+          <p class="price">R$ 129,90</p>
+          <button>Adicionar ao carrinho</button>
+        </div>
+
+        <div class="card">
+          <img src=data:image/jpeg;base64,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 alt="Pincéis de maquiagem sobre mesa de madeira">
+          <h3>Kit de Pincéis Profissional</h3>
+          <p>Conjunto com 7 pincéis macios ideais para acabamento perfeito.</p>
+          <p class="price">R$ 179,90</p>
+          <button>Adicionar ao carrinho</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>A <strong>Ellevate Makeup</strong> é uma marca dedicada à valorização da beleza feminina através de produtos de alta qualidade. Este site foi desenvolvido com foco em <strong>usabilidade</strong> e <strong>acessibilidade</strong>, oferecendo uma navegação fluida, cores com bom contraste e descrições alternativas em todas as imagens.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Fale Conosco</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+        <br>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Ellevate Makeup — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
